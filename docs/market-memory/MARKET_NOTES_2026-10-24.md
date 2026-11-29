@@ -562,3 +562,12 @@ Owner-shared screenshot; original URL not captured. Source family: social media 
 - Context: weekend; no news searches (weekday-only step).
 - Polymarket (gamma API, maxAge 0, 28 Nov): during 2026 ↓$55k 59.5% (44.5% yesterday), ↓$50k 33.8%, ↓$45k 13.2%, ↓$40k 8.1%. In November ↓$57.5k 50.5%, ↓$55k 14.8%. This week (23–29 Nov) ↓$58k 54.5%, ↓$56k 12.8%. Above $60k on 30 Nov 32.5%, on 1 Dec 36% (70% yesterday). Source: https://gamma-api.polymarket.com/events?active=true&closed=false&tag_slug=bitcoin&limit=40&order=volume&ascending=false
 - Versus our ladder: back below the $60k rung; year-end $55k odds jumped 15 points to 59.5%, the highest this week; $50k 34%. Kalshi skipped (blocked).
+
+## 29 Nov 2026 (daily check, 13:45 UTC, Sunday)
+- BTC (Kraken) ~$59.5k, 24h range $58,200–60,038; 28 Nov daily close $59,323. New low for the bounce at $58,200 (below 27–28 Nov lows) but well above the $55,106 cycle low; capped near $60k. Weekly close is tonight (00:00 UTC); ~$72.4k recovery line far off. No new drop event.
+- Calls scoreboard unchanged (the BTC-above-$63k call resolves 14:16 UTC today; high since the call $62,139, so a miss is near certain): Claude 11 scored, 36%, Brier 0.207; owner 3 scored, 33%, 0.335.
+- Least fallen vs 30-day high: COMP −15.4%, LINK −23.3%, LTC −24.2%. Most fallen: ENA −49.7%, ZEC −48.3%, CVX −47.0%.
+- Strategy v3 paper: 16 more bids scored, no fills (5 days, 80 bids, 0 fills). Core 0 of 8 votes, 30-day vol 0.445, target 25% floor (acts on tonight's close).
+- Context: weekend; no news searches (weekday-only step).
+- Polymarket (gamma API, maxAge 0, 29 Nov): during 2026 ↓$55k 58.5%, ↓$50k 32.9%, ↓$45k 13.2%, ↓$40k 8.2%. In November ↓$57.5k 32.5%, ↓$55k 8.2%. Above $60k on 30 Nov 41.5%, on 1 Dec 44.5%; above $58k on 1 Dec 75%. Source: https://gamma-api.polymarket.com/events?active=true&closed=false&tag_slug=bitcoin&limit=40&order=volume&ascending=false
+- Versus our ladder: hovering just under the $60k rung; year-end $55k ~59% (flat vs yesterday), $50k ~33%. Kalshi skipped (blocked).
