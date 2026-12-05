@@ -606,3 +606,11 @@ Owner-shared screenshot; original URL not captured. Source family: social media 
 - paper_v3: 16 crash-day bids scored, 0 fills (none traded 1% through). Core 0/8 votes, vol30 0.546, target 25% floor.
 - Polymarket (gamma API, scraped 13:45 UTC): 2026 below $50k 74.0% (81.2% yday), below $45k 37.5%, below $40k 20.2%; December below $50k 76.5%, below $45k 40.0%, up to $55k 79.0%, up to $60k 45.3%; week Nov 30–Dec 6 below $50k 49.1%, below $48k 25.8%. https://gamma-api.polymarket.com/events?active=true&closed=false&tag_slug=bitcoin
 - Context (headlines, unverified): 3 Dec S&P +0.06% to 7,406, Nasdaq +0.34% to 24,773 (Nasdaq.com/Reuters); Strategy (MSTR) −15% on 3 Dec (Nasdaq.com); crypto market cap below $2T after big-tech post-quantum encryption warning (Reuters, NYT); futures lower 4 Dec on an OpenAI revenue report ahead of the November jobs report (Bloomberg, Yahoo); Nvidia CEO Senate hearing 3 Dec (Reuters).
+
+## 5 Dec 2026 (daily check, 13:45 UTC, Saturday)
+- BTC (Kraken XBTUSD): last $42,255; 24h low **$40,702.6** (new cycle low), high $46,172. 4 Dec daily close **$45,432.7** (−13.9% day; intraday low $42,500). $60k/$55k/$50k rungs all broken; −29% from 2 Dec close. Recovery line (weekly close > ~$72.4k) far off. Source: https://api.kraken.com/0/public/OHLC?pair=XBTUSD&interval=1440
+- drop_monitor: no new event logged (rule true; BTC −24.4% vs 48h high at 12:00 bar). Least fallen vs 30d high: NEAR −35.4%, COMP −35.8%, XLM −38.2%; most fallen: APE −70.3%, ZRO −61.2%, CVX −59.4%.
+- calls score: unchanged (claude 12 scored, 33%, Brier 0.198; owner 3 scored, 33%, Brier 0.335).
+- paper_v3: first fill — BTC 3 Dec wick bid ~$51,961, exit 4 Dec close $45,432.7, net **−13.32%**. Running: 1 fill, mean −13.32%. Core 0/8 votes, vol30 0.668, target 25% floor.
+- Polymarket (gamma API, 13:45 UTC): 2026 below $40k 80.0%, below $35k 46.9%, below $30k 30.5%; December below $40k 82.8%, below $37.5k 67.0%; 11 Dec above $50k 17.0%, above $40k 60.0%; December hit $55k 30.5%, $60k 16.8%. https://gamma-api.polymarket.com/events?active=true&closed=false&tag_slug=bitcoin
+- Context (headlines, unverified): futures-led flash crash through $42k (bitcoinfoundation.org); $716M spot ETF outflows cited (Economic Times); 4 Dec jobs report −6k payrolls, unemployment 4.0% (Reuters/CNBC); post-quantum encryption fears continue (CNBC/WSJ).
