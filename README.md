@@ -1,8 +1,8 @@
 # Zobiris live prediction panel
 
-Updated 2026-12-06 22:45 UTC. Current model `panel-logit-v3`, refit every run on each coin's own Kraken history. Research only: no trading authority.
+Updated 2026-12-07 07:54 UTC. Current model `panel-logit-v3`, refit every run on each coin's own Kraken history. Research only: no trading authority.
 
-2385 predictions logged; 4590 windows scored.
+2415 predictions logged; 4650 windows scored.
 
 ## Scorecard
 
@@ -38,74 +38,74 @@ Skill above 0 means the panel beat the base rate (how often the event happened i
 | panel-logit-v1 | 4h | 4h | range widens | 15 | 0.251 | 0.237 | -0.056 |
 | panel-logit-v1 | 4h | 4h | shape | 15 | 0.703 | 0.679 | -0.035 |
 | panel-logit-v1 | 4h | 4h | volume rises | 15 | 0.254 | 0.243 | -0.042 |
-| panel-logit-v3 | 1d | 1d | closes higher | 630 | 0.248 | 0.246 | -0.009 |
-| panel-logit-v3 | 1d | 1d | beats BTC | 630 | 0.252 | 0.252 | -0.001 |
-| panel-logit-v3 | 1d | 1d | new 7-day high | 630 | 0.033 | 0.053 | +0.382 |
-| panel-logit-v3 | 1d | 1d | new 7-day low | 630 | 0.177 | 0.242 | +0.267 |
-| panel-logit-v3 | 1d | 1d | range widens | 630 | 0.214 | 0.250 | +0.145 |
-| panel-logit-v3 | 1d | 1d | shape | 630 | 0.737 | 0.742 | +0.007 |
-| panel-logit-v3 | 1d | 1d | volume rises | 630 | 0.215 | 0.251 | +0.144 |
-| panel-logit-v3 | 1d | 7d | closes higher | 540 | 0.240 | 0.205 | -0.171 |
-| panel-logit-v3 | 1d | 7d | beats BTC | 540 | 0.246 | 0.264 | +0.066 |
-| panel-logit-v3 | 1d | 7d | new 7-day high | 540 | 0.132 | 0.183 | +0.280 |
-| panel-logit-v3 | 1d | 7d | new 7-day low | 540 | 0.173 | 0.254 | +0.317 |
-| panel-logit-v3 | 1d | 7d | range widens | 540 | 0.235 | 0.252 | +0.068 |
-| panel-logit-v3 | 1d | 7d | shape | 540 | 0.780 | 0.792 | +0.015 |
-| panel-logit-v3 | 1d | 7d | volume rises | 540 | 0.221 | 0.245 | +0.099 |
-| panel-logit-v3 | 4h | 24h | closes higher | 1665 | 0.275 | 0.248 | -0.110 |
-| panel-logit-v3 | 4h | 24h | beats BTC | 1665 | 0.271 | 0.249 | -0.087 |
-| panel-logit-v3 | 4h | 24h | new 7-day high | 1665 | 0.032 | 0.053 | +0.390 |
-| panel-logit-v3 | 4h | 24h | new 7-day low | 1665 | 0.193 | 0.232 | +0.167 |
-| panel-logit-v3 | 4h | 24h | range widens | 1665 | 0.236 | 0.252 | +0.061 |
-| panel-logit-v3 | 4h | 24h | shape | 1665 | 0.746 | 0.746 | -0.000 |
-| panel-logit-v3 | 4h | 24h | volume rises | 1665 | 0.237 | 0.251 | +0.055 |
-| panel-logit-v3 | 4h | 4h | closes higher | 1695 | 0.259 | 0.250 | -0.037 |
-| panel-logit-v3 | 4h | 4h | beats BTC | 1695 | 0.257 | 0.250 | -0.027 |
-| panel-logit-v3 | 4h | 4h | new 7-day high | 1695 | 0.010 | 0.015 | +0.331 |
-| panel-logit-v3 | 4h | 4h | new 7-day low | 1695 | 0.088 | 0.109 | +0.193 |
-| panel-logit-v3 | 4h | 4h | range widens | 1695 | 0.231 | 0.252 | +0.083 |
-| panel-logit-v3 | 4h | 4h | shape | 1695 | 0.669 | 0.687 | +0.027 |
-| panel-logit-v3 | 4h | 4h | volume rises | 1695 | 0.230 | 0.252 | +0.085 |
+| panel-logit-v3 | 1d | 1d | closes higher | 645 | 0.251 | 0.247 | -0.015 |
+| panel-logit-v3 | 1d | 1d | beats BTC | 645 | 0.252 | 0.251 | -0.005 |
+| panel-logit-v3 | 1d | 1d | new 7-day high | 645 | 0.033 | 0.053 | +0.382 |
+| panel-logit-v3 | 1d | 1d | new 7-day low | 645 | 0.181 | 0.238 | +0.241 |
+| panel-logit-v3 | 1d | 1d | range widens | 645 | 0.212 | 0.250 | +0.153 |
+| panel-logit-v3 | 1d | 1d | shape | 645 | 0.740 | 0.744 | +0.005 |
+| panel-logit-v3 | 1d | 1d | volume rises | 645 | 0.211 | 0.251 | +0.158 |
+| panel-logit-v3 | 1d | 7d | closes higher | 555 | 0.237 | 0.204 | -0.164 |
+| panel-logit-v3 | 1d | 7d | beats BTC | 555 | 0.248 | 0.266 | +0.067 |
+| panel-logit-v3 | 1d | 7d | new 7-day high | 555 | 0.133 | 0.183 | +0.275 |
+| panel-logit-v3 | 1d | 7d | new 7-day low | 555 | 0.175 | 0.253 | +0.308 |
+| panel-logit-v3 | 1d | 7d | range widens | 555 | 0.234 | 0.253 | +0.072 |
+| panel-logit-v3 | 1d | 7d | shape | 555 | 0.781 | 0.793 | +0.015 |
+| panel-logit-v3 | 1d | 7d | volume rises | 555 | 0.223 | 0.247 | +0.098 |
+| panel-logit-v3 | 4h | 24h | closes higher | 1680 | 0.276 | 0.248 | -0.110 |
+| panel-logit-v3 | 4h | 24h | beats BTC | 1680 | 0.272 | 0.249 | -0.091 |
+| panel-logit-v3 | 4h | 24h | new 7-day high | 1680 | 0.032 | 0.053 | +0.393 |
+| panel-logit-v3 | 4h | 24h | new 7-day low | 1680 | 0.193 | 0.231 | +0.164 |
+| panel-logit-v3 | 4h | 24h | range widens | 1680 | 0.236 | 0.252 | +0.063 |
+| panel-logit-v3 | 4h | 24h | shape | 1680 | 0.748 | 0.746 | -0.002 |
+| panel-logit-v3 | 4h | 24h | volume rises | 1680 | 0.236 | 0.251 | +0.060 |
+| panel-logit-v3 | 4h | 4h | closes higher | 1710 | 0.259 | 0.250 | -0.037 |
+| panel-logit-v3 | 4h | 4h | beats BTC | 1710 | 0.256 | 0.250 | -0.025 |
+| panel-logit-v3 | 4h | 4h | new 7-day high | 1710 | 0.010 | 0.015 | +0.331 |
+| panel-logit-v3 | 4h | 4h | new 7-day low | 1710 | 0.087 | 0.108 | +0.193 |
+| panel-logit-v3 | 4h | 4h | range widens | 1710 | 0.232 | 0.252 | +0.082 |
+| panel-logit-v3 | 4h | 4h | shape | 1710 | 0.666 | 0.686 | +0.028 |
+| panel-logit-v3 | 4h | 4h | volume rises | 1710 | 0.230 | 0.252 | +0.086 |
 
 ## Latest 4h chart, 24h ahead
 
 | Coin | Candle (UTC) | Close | New high | New low | Range widens | Volume rises | Up* | Beats BTC* | Likeliest shape* |
 |---|---|---:|---:|---:|---:|---:|---:|---:|---|
-| ADA | 12-06 16:00 | 0.129109 | 3% | 2% | 32% | 42% | 47% | 70% | range 79% |
-| AVAX | 12-06 16:00 | 5.697 | 4% | 4% | 46% | 23% | 38% | 60% | range 71% |
-| COMP | 12-06 16:00 | 11.44 | 2% | 4% | 7% | 38% | 61% | 45% | range 93% |
-| DOGE | 12-06 16:00 | 0.0493876 | 9% | 1% | 27% | 27% | 38% | 68% | range 91% |
-| DOT | 12-06 16:00 | 0.5263 | 7% | 12% | 35% | 53% | 39% | 60% | range 76% |
-| ETH | 12-06 16:00 | 1449.6 | 8% | 6% | 64% | 55% | 28% | 39% | range 55% |
-| HBAR | 12-06 16:00 | 0.05012 | 36% | 1% | 36% | 35% | 33% | 56% | trend down 61% |
-| LINK | 12-06 16:00 | 7.56154 | 13% | 13% | 18% | 37% | 43% | 70% | range 73% |
-| LTC | 12-06 16:00 | 34.04 | 12% | 5% | 47% | 55% | 46% | 60% | range 48% |
-| NEAR | 12-06 16:00 | 2.9791 | 15% | 9% | 52% | 58% | 37% | 49% | range 68% |
-| SOL | 12-06 16:00 | 61.93 | 19% | 4% | 33% | 53% | 23% | 33% | range 35% |
-| SUI | 12-06 16:00 | 0.5916 | 7% | 4% | 40% | 42% | 43% | 66% | range 75% |
-| TON | 12-06 16:00 | 0.801 | 8% | 3% | 39% | 51% | 49% | 76% | range 66% |
-| XRP | 12-06 16:00 | 0.7734 | 14% | 6% | 56% | 63% | 42% | 66% | range 69% |
-| ZEC | 12-06 16:00 | 843.52 | 14% | 1% | 35% | 26% | 30% | 25% | range 84% |
+| ADA | 12-07 00:00 | 0.128899 | 3% | 2% | 28% | 38% | 54% | 59% | range 63% |
+| AVAX | 12-07 00:00 | 5.737 | 3% | 3% | 49% | 28% | 35% | 47% | range 58% |
+| COMP | 12-07 00:00 | 11.44 | 3% | 3% | 8% | 37% | 62% | 38% | range 92% |
+| DOGE | 12-07 00:00 | 0.0493204 | 6% | 2% | 30% | 22% | 45% | 73% | range 82% |
+| DOT | 12-07 00:00 | 0.5186 | 4% | 16% | 47% | 58% | 42% | 51% | range 71% |
+| ETH | 12-07 00:00 | 1467.16 | 6% | 4% | 54% | 55% | 34% | 36% | range 50% |
+| HBAR | 12-07 00:00 | 0.05015 | 28% | 1% | 50% | 42% | 38% | 47% | trend down 41% |
+| LINK | 12-07 00:00 | 7.61578 | 7% | 10% | 26% | 29% | 44% | 62% | range 68% |
+| LTC | 12-07 00:00 | 35.16 | 16% | 4% | 44% | 54% | 50% | 52% | trend up 47% |
+| NEAR | 12-07 00:00 | 2.8078 | 6% | 25% | 58% | 52% | 42% | 56% | range 62% |
+| SOL | 12-07 00:00 | 61.39 | 12% | 5% | 34% | 42% | 36% | 44% | range 39% |
+| SUI | 12-07 00:00 | 0.5898 | 3% | 3% | 40% | 33% | 43% | 53% | range 75% |
+| TON | 12-07 00:00 | 0.796 | 13% | 5% | 33% | 49% | 56% | 72% | range 60% |
+| XRP | 12-07 00:00 | 0.77631 | 14% | 5% | 60% | 62% | 50% | 58% | range 60% |
+| ZEC | 12-07 00:00 | 803.28 | 3% | 7% | 62% | 46% | 31% | 28% | range 69% |
 
 ## Latest 1d chart, 7d ahead
 
 | Coin | Candle (UTC) | Close | New high | New low | Range widens | Volume rises | Up* | Beats BTC* | Likeliest shape* |
 |---|---|---:|---:|---:|---:|---:|---:|---:|---|
-| ADA | 12-05 00:00 | 0.122015 | 2% | 70% | 10% | 43% | 32% | 64% | trend down 40% |
-| AVAX | 12-05 00:00 | 5.351 | 3% | 83% | 23% | 14% | 36% | 48% | failed breakout 29% |
-| COMP | 12-05 00:00 | 11.14 | 0% | 54% | 6% | 19% | 74% | 77% | trend up 68% |
-| DOGE | 12-05 00:00 | 0.0445131 | 0% | 86% | 12% | 11% | 44% | 53% | range 42% |
-| DOT | 12-05 00:00 | 0.5089 | 0% | 81% | 14% | 4% | 19% | 15% | range 45% |
-| ETH | 12-05 00:00 | 1328.03 | 0% | 89% | 13% | 14% | 24% | 48% | trend down 49% |
-| HBAR | 12-05 00:00 | 0.05326 | 11% | 44% | 12% | 4% | 9% | 32% | trend down 36% |
-| LINK | 12-05 00:00 | 7.2726 | 2% | 84% | 13% | 30% | 40% | 82% | trend down 33% |
-| LTC | 12-05 00:00 | 32.24 | 0% | 91% | 24% | 17% | 36% | 42% | breakdown 26% |
-| NEAR | 12-05 00:00 | 2.8178 | 1% | 78% | 20% | 12% | 13% | 17% | range 43% |
-| SOL | 12-05 00:00 | 56.56 | 1% | 84% | 11% | 23% | 22% | 31% | range 42% |
-| SUI | 12-05 00:00 | 0.561 | 0% | 78% | 18% | 3% | 17% | 12% | trend down 47% |
-| TON | 12-05 00:00 | 0.773 | 7% | 81% | 28% | 44% | 46% | 60% | range 41% |
-| XRP | 12-05 00:00 | 0.73715 | 5% | 84% | 23% | 51% | 52% | 73% | failed breakout 38% |
-| ZEC | 12-05 00:00 | 826.65 | 20% | 33% | 23% | 38% | 38% | 51% | failed breakout 43% |
+| ADA | 12-06 00:00 | 0.1289 | 20% | 33% | 20% | 32% | 37% | 59% | range 30% |
+| AVAX | 12-06 00:00 | 5.679 | 23% | 45% | 23% | 21% | 50% | 56% | range 51% |
+| COMP | 12-06 00:00 | 11.33 | 7% | 41% | 26% | 18% | 91% | 95% | trend up 73% |
+| DOGE | 12-06 00:00 | 0.0490274 | 9% | 36% | 15% | 12% | 40% | 33% | range 64% |
+| DOT | 12-06 00:00 | 0.5221 | 5% | 52% | 18% | 6% | 53% | 55% | range 53% |
+| ETH | 12-06 00:00 | 1430.68 | 8% | 57% | 16% | 17% | 23% | 45% | range 40% |
+| HBAR | 12-06 00:00 | 0.04997 | 8% | 51% | 4% | 5% | 20% | 35% | range 36% |
+| LINK | 12-06 00:00 | 7.55303 | 7% | 37% | 7% | 10% | 40% | 76% | range 41% |
+| LTC | 12-06 00:00 | 34.69 | 7% | 38% | 17% | 27% | 48% | 63% | range 50% |
+| NEAR | 12-06 00:00 | 2.885 | 19% | 36% | 29% | 18% | 60% | 65% | range 54% |
+| SOL | 12-06 00:00 | 61.14 | 15% | 34% | 8% | 18% | 46% | 60% | range 49% |
+| SUI | 12-06 00:00 | 0.5865 | 4% | 41% | 17% | 9% | 33% | 35% | range 68% |
+| TON | 12-06 00:00 | 0.796 | 13% | 52% | 15% | 14% | 50% | 60% | range 56% |
+| XRP | 12-06 00:00 | 0.76939 | 22% | 36% | 20% | 36% | 58% | 73% | range 47% |
+| ZEC | 12-06 00:00 | 817.23 | 20% | 23% | 34% | 14% | 46% | 53% | range 34% |
 
 \* No proven skill yet: logged so the scorecard can test it, not to act on.
 
