@@ -1870,3 +1870,19 @@
 {"coin": "SUI", "t": "2026-12-07T21:47:02+00:00", "total": 28715919, "usd_24h": {"binanceus": 106367, "bitstamp": 511110, "coinbase": 16509681, "gemini": 0, "kraken": 5484078, "okx": 6104684}}
 {"coin": "ZEC", "t": "2026-12-07T21:47:02+00:00", "total": 407088063, "usd_24h": {"binanceus": 3236509, "bitstamp": 3963440, "coinbase": 304032246, "gemini": 0, "kraken": 28375475, "okx": 67480393}}
 {"coin": "TON", "t": "2026-12-07T21:47:02+00:00", "total": 2176347, "usd_24h": {"coinbase": 975004, "kraken": 1201343}}
+{"coin": "BTC", "t": "2026-12-08T10:50:35+00:00", "total": 3892632973, "usd_24h": {"binanceus": 25317083, "bitstamp": 130956282, "coinbase": 2407261149, "gemini": 0, "kraken": 509889792, "okx": 819208667}}
+{"coin": "COMP", "t": "2026-12-08T10:50:35+00:00", "total": 2038489, "usd_24h": {"binanceus": 176248, "bitstamp": 83525, "coinbase": 1243072, "kraken": 38231, "okx": 497412}}
+{"coin": "HBAR", "t": "2026-12-08T10:50:35+00:00", "total": 14714296, "usd_24h": {"binanceus": 40947, "bitstamp": 495311, "coinbase": 10224843, "kraken": 1786086, "okx": 2167108}}
+{"coin": "SOL", "t": "2026-12-08T10:50:35+00:00", "total": 445964718, "usd_24h": {"binanceus": 2557143, "bitstamp": 26510656, "coinbase": 281449051, "gemini": 0, "kraken": 43423749, "okx": 92024119}}
+{"coin": "ETH", "t": "2026-12-08T10:50:35+00:00", "total": 839476589, "usd_24h": {"binanceus": 9700207, "bitstamp": 34248203, "coinbase": 512152604, "gemini": 0, "kraken": 95923545, "okx": 187452030}}
+{"coin": "XRP", "t": "2026-12-08T10:50:35+00:00", "total": 318957375, "usd_24h": {"binanceus": 2950873, "bitstamp": 18093824, "coinbase": 230286991, "gemini": 0, "kraken": 33886101, "okx": 33739584}}
+{"coin": "ADA", "t": "2026-12-08T10:50:35+00:00", "total": 27576747, "usd_24h": {"binanceus": 365789, "bitstamp": 3895335, "coinbase": 14208292, "kraken": 5203352, "okx": 3903979}}
+{"coin": "AVAX", "t": "2026-12-08T10:50:35+00:00", "total": 16772657, "usd_24h": {"binanceus": 30744, "bitstamp": 1064438, "coinbase": 11022294, "gemini": 0, "kraken": 1981707, "okx": 2673475}}
+{"coin": "LINK", "t": "2026-12-08T10:50:35+00:00", "total": 26409426, "usd_24h": {"binanceus": 71189, "bitstamp": 749742, "coinbase": 15886652, "gemini": 0, "kraken": 5151713, "okx": 4550130}}
+{"coin": "DOGE", "t": "2026-12-08T10:50:35+00:00", "total": 49737419, "usd_24h": {"binanceus": 274277, "bitstamp": 13612170, "coinbase": 13793123, "gemini": 0, "kraken": 5850135, "okx": 16207715}}
+{"coin": "DOT", "t": "2026-12-08T10:50:35+00:00", "total": 7253225, "usd_24h": {"binanceus": 3288, "bitstamp": 144793, "coinbase": 4102849, "gemini": 0, "kraken": 608363, "okx": 2393933}}
+{"coin": "LTC", "t": "2026-12-08T10:50:35+00:00", "total": 30945445, "usd_24h": {"binanceus": 99738, "bitstamp": 928595, "coinbase": 18151333, "gemini": 0, "kraken": 5058376, "okx": 6707403}}
+{"coin": "NEAR", "t": "2026-12-08T10:50:35+00:00", "total": 80767482, "usd_24h": {"binanceus": 134729, "bitstamp": 1900186, "coinbase": 45607763, "gemini": 0, "kraken": 9599088, "okx": 23525715}}
+{"coin": "SUI", "t": "2026-12-08T10:50:35+00:00", "total": 28553757, "usd_24h": {"binanceus": 141720, "bitstamp": 394292, "coinbase": 17435403, "gemini": 0, "kraken": 4379104, "okx": 6203239}}
+{"coin": "ZEC", "t": "2026-12-08T10:50:35+00:00", "total": 366145961, "usd_24h": {"binanceus": 2124394, "bitstamp": 2032751, "coinbase": 266554276, "gemini": 0, "kraken": 26065824, "okx": 69368716}}
+{"coin": "TON", "t": "2026-12-08T10:50:35+00:00", "total": 1295819, "usd_24h": {"coinbase": 600718, "kraken": 695101}}
