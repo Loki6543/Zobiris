@@ -640,3 +640,12 @@ Owner-shared screenshot; original URL not captured. Source family: social media 
 - paper_v3: 16 scored, 0 new fills. Running 14 fills, mean −1.98%. Core 0/8 votes, vol30 0.752, target 25% (acts on Sunday close only).
 - Polymarket: 2026 dip to $40k 36.8% (down from 44.4%); December hit $50k/$55k/$60k 77.5/36.5/14.9%, dip to $40k 36.6%; week 7–13 Dec hit $50k 58.5%; above $50k on 11 Dec 26%, above $48k 47%.
 - Context (news snippets, unverified): S&P 500 −1% to 7,222.54 and Nasdaq −1.58% on Mon 7 Dec, led by Nvidia and Tesla; Nvidia reportedly fell another 7% after a reporting delay. Futures firmer Tuesday. Fed decision Wednesday 9 Dec; one source says markets price a quarter-point *hike* (conflicts with earlier cut talk; treat as unconfirmed). ETF-flow search returned nothing today.
+
+## 9 Dec 2026 (daily check, 13:45 UTC, Wednesday)
+
+- BTC (Kraken) last $49,708 (24h high $49,872); 8 Dec close $47,285.0. Testing the $50k ladder level from below; $55k/$60k and the 21 Nov low ($55,106) still well above; recovery line (~$72.4k weekly) far off. AEGIS $54k review flag remains set.
+- drop_monitor: no new event. **New score** for the 6 Dec 10:00 drop (72h): least-fallen −8.77%, most-fallen −5.69%, spread −3.08 pts (most-fallen outperformed again, as on 3 Dec). Closest to 30-day high now: XLM, BCH, NEAR. Furthest: ZRO, APE, CVX.
+- calls score: unchanged (Claude 12/12 scored, hit 0.33, Brier 0.198; owner 3/3, hit 0.33, Brier 0.335).
+- paper_v3: 16 scored, 0 new fills. Running 14 fills, mean −1.98%. Core 0/8 votes, vol30 0.753, target 25%.
+- Polymarket (gamma-api.polymarket.com, bitcoin tag): December hit $50k 97% (from 77.5%), $55k 51.5% (from 36.5%), $60k 22.9% (from 14.9%); December dip to $40k 26%; 2026 dip to $35k 11%. Week 7–13 Dec hit $52k 56.5%, $54k 29%. Above $50k on 11 Dec 45.5%, on 14 Dec 47%.
+- Context (news snippets, unverified): Tue 8 Dec S&P 500 +0.48%, Nasdaq +0.84%, Dow +0.63% to 50,738.80 on a tech rebound. Fed decision today; several outlets now describe a quarter-point *hike* as expected, with Trump publicly demanding the "lowest interest rate of any country." Nvidia filing/report due. ETF-flow and liquidation searches returned nothing.
