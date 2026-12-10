@@ -1,8 +1,8 @@
 # Zobiris live prediction panel
 
-Updated 2026-12-10 02:54 UTC. Current model `panel-logit-v3`, refit every run on each coin's own Kraken history. Research only: no trading authority.
+Updated 2026-12-10 19:31 UTC. Current model `panel-logit-v3`, refit every run on each coin's own Kraken history. Research only: no trading authority.
 
-2535 predictions logged; 4905 windows scored.
+2550 predictions logged; 4935 windows scored.
 
 ## Scorecard
 
@@ -52,40 +52,40 @@ Skill above 0 means the panel beat the base rate (how often the event happened i
 | panel-logit-v3 | 1d | 7d | range widens | 600 | 0.233 | 0.254 | +0.085 |
 | panel-logit-v3 | 1d | 7d | shape | 600 | 0.789 | 0.799 | +0.012 |
 | panel-logit-v3 | 1d | 7d | volume rises | 600 | 0.225 | 0.250 | +0.102 |
-| panel-logit-v3 | 4h | 24h | closes higher | 1770 | 0.275 | 0.248 | -0.106 |
-| panel-logit-v3 | 4h | 24h | beats BTC | 1770 | 0.271 | 0.248 | -0.092 |
-| panel-logit-v3 | 4h | 24h | new 7-day high | 1770 | 0.031 | 0.051 | +0.399 |
-| panel-logit-v3 | 4h | 24h | new 7-day low | 1770 | 0.185 | 0.222 | +0.168 |
-| panel-logit-v3 | 4h | 24h | range widens | 1770 | 0.234 | 0.252 | +0.070 |
-| panel-logit-v3 | 4h | 24h | shape | 1770 | 0.731 | 0.736 | +0.006 |
-| panel-logit-v3 | 4h | 24h | volume rises | 1770 | 0.236 | 0.252 | +0.063 |
-| panel-logit-v3 | 4h | 4h | closes higher | 1785 | 0.259 | 0.250 | -0.037 |
-| panel-logit-v3 | 4h | 4h | beats BTC | 1785 | 0.256 | 0.250 | -0.025 |
-| panel-logit-v3 | 4h | 4h | new 7-day high | 1785 | 0.009 | 0.014 | +0.336 |
-| panel-logit-v3 | 4h | 4h | new 7-day low | 1785 | 0.084 | 0.104 | +0.194 |
-| panel-logit-v3 | 4h | 4h | range widens | 1785 | 0.231 | 0.252 | +0.082 |
-| panel-logit-v3 | 4h | 4h | shape | 1785 | 0.657 | 0.679 | +0.033 |
-| panel-logit-v3 | 4h | 4h | volume rises | 1785 | 0.229 | 0.252 | +0.089 |
+| panel-logit-v3 | 4h | 24h | closes higher | 1785 | 0.276 | 0.249 | -0.110 |
+| panel-logit-v3 | 4h | 24h | beats BTC | 1785 | 0.272 | 0.249 | -0.093 |
+| panel-logit-v3 | 4h | 24h | new 7-day high | 1785 | 0.031 | 0.051 | +0.401 |
+| panel-logit-v3 | 4h | 24h | new 7-day low | 1785 | 0.184 | 0.221 | +0.165 |
+| panel-logit-v3 | 4h | 24h | range widens | 1785 | 0.233 | 0.252 | +0.073 |
+| panel-logit-v3 | 4h | 24h | shape | 1785 | 0.732 | 0.736 | +0.006 |
+| panel-logit-v3 | 4h | 24h | volume rises | 1785 | 0.235 | 0.251 | +0.066 |
+| panel-logit-v3 | 4h | 4h | closes higher | 1800 | 0.258 | 0.250 | -0.035 |
+| panel-logit-v3 | 4h | 4h | beats BTC | 1800 | 0.257 | 0.250 | -0.028 |
+| panel-logit-v3 | 4h | 4h | new 7-day high | 1800 | 0.009 | 0.014 | +0.336 |
+| panel-logit-v3 | 4h | 4h | new 7-day low | 1800 | 0.083 | 0.103 | +0.194 |
+| panel-logit-v3 | 4h | 4h | range widens | 1800 | 0.231 | 0.252 | +0.083 |
+| panel-logit-v3 | 4h | 4h | shape | 1800 | 0.657 | 0.680 | +0.033 |
+| panel-logit-v3 | 4h | 4h | volume rises | 1800 | 0.229 | 0.251 | +0.089 |
 
 ## Latest 4h chart, 24h ahead
 
 | Coin | Candle (UTC) | Close | New high | New low | Range widens | Volume rises | Up* | Beats BTC* | Likeliest shape* |
 |---|---|---:|---:|---:|---:|---:|---:|---:|---|
-| ADA | 12-09 20:00 | 0.130573 | 10% | 14% | 70% | 60% | 40% | 49% | trend down 36% |
-| AVAX | 12-09 20:00 | 5.779 | 6% | 7% | 55% | 36% | 35% | 46% | trend down 40% |
-| COMP | 12-09 20:00 | 11.12 | 5% | 32% | 46% | 61% | 38% | 54% | range 55% |
-| DOGE | 12-09 20:00 | 0.04939 | 7% | 22% | 65% | 64% | 29% | 34% | trend down 33% |
-| DOT | 12-09 20:00 | 0.5381 | 9% | 15% | 48% | 34% | 48% | 56% | trend down 31% |
-| ETH | 12-09 20:00 | 1510.03 | 17% | 6% | 56% | 59% | 25% | 23% | trend down 41% |
-| HBAR | 12-09 20:00 | 0.04887 | 31% | 6% | 72% | 69% | 24% | 28% | trend down 38% |
-| LINK | 12-09 20:00 | 7.55942 | 9% | 17% | 54% | 60% | 27% | 51% | trend down 42% |
-| LTC | 12-09 20:00 | 35.89 | 9% | 15% | 75% | 75% | 51% | 46% | trend up 29% |
-| NEAR | 12-09 20:00 | 2.8096 | 10% | 16% | 60% | 49% | 57% | 57% | trend up 30% |
-| SOL | 12-09 20:00 | 62.34 | 12% | 13% | 49% | 47% | 41% | 37% | trend down 37% |
-| SUI | 12-09 20:00 | 0.6003 | 8% | 11% | 56% | 43% | 43% | 53% | range 38% |
-| TON | 12-09 20:00 | 0.784 | 3% | 18% | 72% | 77% | 39% | 37% | trend down 29% |
-| XRP | 12-09 20:00 | 0.81523 | 17% | 9% | 59% | 64% | 46% | 54% | range 33% |
-| ZEC | 12-09 20:00 | 795.08 | 21% | 5% | 44% | 46% | 27% | 27% | range 52% |
+| ADA | 12-10 12:00 | 0.127928 | 2% | 42% | 76% | 69% | 40% | 57% | trend down 28% |
+| AVAX | 12-10 12:00 | 5.646 | 3% | 29% | 46% | 39% | 36% | 53% | range 34% |
+| COMP | 12-10 12:00 | 10.8 | 1% | 64% | 47% | 64% | 36% | 54% | range 50% |
+| DOGE | 12-10 12:00 | 0.047559 | 1% | 71% | 78% | 73% | 38% | 50% | trend down 24% |
+| DOT | 12-10 12:00 | 0.5374 | 3% | 46% | 71% | 66% | 40% | 45% | trend up 29% |
+| ETH | 12-10 12:00 | 1455.6 | 2% | 34% | 65% | 59% | 41% | 53% | trend up 31% |
+| HBAR | 12-10 12:00 | 0.04774 | 12% | 37% | 70% | 70% | 31% | 45% | trend down 28% |
+| LINK | 12-10 12:00 | 7.2807 | 1% | 64% | 58% | 62% | 34% | 64% | range 26% |
+| LTC | 12-10 12:00 | 35.58 | 6% | 37% | 68% | 69% | 48% | 51% | trend up 29% |
+| NEAR | 12-10 12:00 | 2.6899 | 3% | 66% | 63% | 53% | 54% | 60% | trend up 27% |
+| SOL | 12-10 12:00 | 59 | 1% | 64% | 73% | 75% | 49% | 68% | trend up 25% |
+| SUI | 12-10 12:00 | 0.5896 | 3% | 27% | 76% | 73% | 54% | 67% | trend up 31% |
+| TON | 12-10 12:00 | 0.744 | 0% | 65% | 77% | 75% | 28% | 33% | trend down 52% |
+| XRP | 12-10 12:00 | 0.7965 | 1% | 25% | 64% | 64% | 34% | 38% | trend down 31% |
+| ZEC | 12-10 12:00 | 760.44 | 6% | 24% | 50% | 40% | 36% | 44% | range 31% |
 
 ## Latest 1d chart, 7d ahead
 
