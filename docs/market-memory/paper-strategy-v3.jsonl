@@ -494,3 +494,36 @@
 {"type": "paper_wick_bid", "coin": "ZEC", "for_utc_day": "2026-12-09", "prior_close": 769.37, "bid": 494.55237, "bid_pct": -35.72, "depth_atr": 2.5, "made_at": "2026-12-09T13:44+00:00"}
 {"type": "paper_wick_score", "coin": "XMR", "for_utc_day": "2026-12-07", "bid": 177.240743, "day_low": 295.27, "filled": false, "exit_close": null, "net_ret_pct": null, "made_at": "2026-12-09T13:44+00:00"}
 {"type": "paper_wick_bid", "coin": "XMR", "for_utc_day": "2026-12-09", "prior_close": 346.58, "bid": 230.581482, "bid_pct": -33.47, "depth_atr": 2.5, "made_at": "2026-12-09T13:44+00:00"}
+{"type": "paper_wick_score", "coin": "BTC", "for_utc_day": "2026-12-08", "bid": 37733.765317, "day_low": 46180.0, "filled": false, "exit_close": null, "net_ret_pct": null, "made_at": "2026-12-10T13:44+00:00"}
+{"type": "paper_wick_bid", "coin": "BTC", "for_utc_day": "2026-12-10", "prior_close": 50430.0, "bid": 41005.832084, "bid_pct": -18.69, "depth_atr": 2.5, "made_at": "2026-12-10T13:44+00:00"}
+{"type": "paper_core_target", "asof_close": "2026-12-09", "votes_of_8": 0, "vol_30d": 0.8, "btc_target_share": 0.25, "note": "acts on Sunday close only", "made_at": "2026-12-10T13:44+00:00"}
+{"type": "paper_wick_score", "coin": "ETH", "for_utc_day": "2026-12-08", "bid": 1139.538319, "day_low": 1405.44, "filled": false, "exit_close": null, "net_ret_pct": null, "made_at": "2026-12-10T13:44+00:00"}
+{"type": "paper_wick_bid", "coin": "ETH", "for_utc_day": "2026-12-10", "prior_close": 1510.03, "bid": 1214.055821, "bid_pct": -19.6, "depth_atr": 2.5, "made_at": "2026-12-10T13:44+00:00"}
+{"type": "paper_wick_score", "coin": "SOL", "for_utc_day": "2026-12-08", "bid": 45.8343, "day_low": 58.55, "filled": false, "exit_close": null, "net_ret_pct": null, "made_at": "2026-12-10T13:44+00:00"}
+{"type": "paper_wick_bid", "coin": "SOL", "for_utc_day": "2026-12-10", "prior_close": 62.34, "bid": 49.19733, "bid_pct": -21.08, "depth_atr": 2.5, "made_at": "2026-12-10T13:44+00:00"}
+{"type": "paper_wick_score", "coin": "XRP", "for_utc_day": "2026-12-08", "bid": 0.62722, "day_low": 0.7814, "filled": false, "exit_close": null, "net_ret_pct": null, "made_at": "2026-12-10T13:44+00:00"}
+{"type": "paper_wick_bid", "coin": "XRP", "for_utc_day": "2026-12-10", "prior_close": 0.81523, "bid": 0.663707, "bid_pct": -18.59, "depth_atr": 2.5, "made_at": "2026-12-10T13:44+00:00"}
+{"type": "paper_wick_score", "coin": "DOGE", "for_utc_day": "2026-12-08", "bid": 0.037444, "day_low": 0.047847, "filled": false, "exit_close": null, "net_ret_pct": null, "made_at": "2026-12-10T13:44+00:00"}
+{"type": "paper_wick_bid", "coin": "DOGE", "for_utc_day": "2026-12-10", "prior_close": 0.04939, "bid": 0.038941, "bid_pct": -21.16, "depth_atr": 2.5, "made_at": "2026-12-10T13:44+00:00"}
+{"type": "paper_wick_score", "coin": "ADA", "for_utc_day": "2026-12-08", "bid": 0.102406, "day_low": 0.127338, "filled": false, "exit_close": null, "net_ret_pct": null, "made_at": "2026-12-10T13:44+00:00"}
+{"type": "paper_wick_bid", "coin": "ADA", "for_utc_day": "2026-12-10", "prior_close": 0.130573, "bid": 0.105375, "bid_pct": -19.3, "depth_atr": 2.5, "made_at": "2026-12-10T13:44+00:00"}
+{"type": "paper_wick_score", "coin": "AVAX", "for_utc_day": "2026-12-08", "bid": 4.352204, "day_low": 5.54, "filled": false, "exit_close": null, "net_ret_pct": null, "made_at": "2026-12-10T13:44+00:00"}
+{"type": "paper_wick_bid", "coin": "AVAX", "for_utc_day": "2026-12-10", "prior_close": 5.779, "bid": 4.614543, "bid_pct": -20.15, "depth_atr": 2.5, "made_at": "2026-12-10T13:44+00:00"}
+{"type": "paper_wick_score", "coin": "LINK", "for_utc_day": "2026-12-08", "bid": 5.777166, "day_low": 7.25779, "filled": false, "exit_close": null, "net_ret_pct": null, "made_at": "2026-12-10T13:44+00:00"}
+{"type": "paper_wick_bid", "coin": "LINK", "for_utc_day": "2026-12-10", "prior_close": 7.55942, "bid": 5.986976, "bid_pct": -20.8, "depth_atr": 2.5, "made_at": "2026-12-10T13:44+00:00"}
+{"type": "paper_wick_score", "coin": "DOT", "for_utc_day": "2026-12-08", "bid": 0.391789, "day_low": 0.5239, "filled": false, "exit_close": null, "net_ret_pct": null, "made_at": "2026-12-10T13:44+00:00"}
+{"type": "paper_wick_bid", "coin": "DOT", "for_utc_day": "2026-12-10", "prior_close": 0.5381, "bid": 0.410811, "bid_pct": -23.66, "depth_atr": 2.5, "made_at": "2026-12-10T13:44+00:00"}
+{"type": "paper_wick_score", "coin": "LTC", "for_utc_day": "2026-12-08", "bid": 27.751512, "day_low": 34.91, "filled": false, "exit_close": null, "net_ret_pct": null, "made_at": "2026-12-10T13:44+00:00"}
+{"type": "paper_wick_bid", "coin": "LTC", "for_utc_day": "2026-12-10", "prior_close": 35.89, "bid": 29.000844, "bid_pct": -19.2, "depth_atr": 2.5, "made_at": "2026-12-10T13:44+00:00"}
+{"type": "paper_wick_score", "coin": "BCH", "for_utc_day": "2026-12-08", "bid": 144.194182, "day_low": 182.73, "filled": false, "exit_close": null, "net_ret_pct": null, "made_at": "2026-12-10T13:44+00:00"}
+{"type": "paper_wick_bid", "coin": "BCH", "for_utc_day": "2026-12-10", "prior_close": 187.42, "bid": 147.833478, "bid_pct": -21.12, "depth_atr": 2.5, "made_at": "2026-12-10T13:44+00:00"}
+{"type": "paper_wick_score", "coin": "XLM", "for_utc_day": "2026-12-08", "bid": 0.100844, "day_low": 0.121146, "filled": false, "exit_close": null, "net_ret_pct": null, "made_at": "2026-12-10T13:44+00:00"}
+{"type": "paper_wick_bid", "coin": "XLM", "for_utc_day": "2026-12-10", "prior_close": 0.122974, "bid": 0.101695, "bid_pct": -17.3, "depth_atr": 2.5, "made_at": "2026-12-10T13:44+00:00"}
+{"type": "paper_wick_score", "coin": "UNI", "for_utc_day": "2026-12-08", "bid": 2.773731, "day_low": 3.8427, "filled": false, "exit_close": null, "net_ret_pct": null, "made_at": "2026-12-10T13:44+00:00"}
+{"type": "paper_wick_bid", "coin": "UNI", "for_utc_day": "2026-12-10", "prior_close": 3.9386, "bid": 2.890903, "bid_pct": -26.6, "depth_atr": 2.5, "made_at": "2026-12-10T13:44+00:00"}
+{"type": "paper_wick_score", "coin": "AAVE", "for_utc_day": "2026-12-08", "bid": 64.300372, "day_low": 84.59, "filled": false, "exit_close": null, "net_ret_pct": null, "made_at": "2026-12-10T13:44+00:00"}
+{"type": "paper_wick_bid", "coin": "AAVE", "for_utc_day": "2026-12-10", "prior_close": 92.75, "bid": 72.033255, "bid_pct": -22.34, "depth_atr": 2.5, "made_at": "2026-12-10T13:44+00:00"}
+{"type": "paper_wick_score", "coin": "ZEC", "for_utc_day": "2026-12-08", "bid": 454.322168, "day_low": 727.59, "filled": false, "exit_close": null, "net_ret_pct": null, "made_at": "2026-12-10T13:44+00:00"}
+{"type": "paper_wick_bid", "coin": "ZEC", "for_utc_day": "2026-12-10", "prior_close": 795.08, "bid": 527.326129, "bid_pct": -33.68, "depth_atr": 2.5, "made_at": "2026-12-10T13:44+00:00"}
+{"type": "paper_wick_score", "coin": "XMR", "for_utc_day": "2026-12-08", "bid": 199.308904, "day_low": 315.76, "filled": false, "exit_close": null, "net_ret_pct": null, "made_at": "2026-12-10T13:44+00:00"}
+{"type": "paper_wick_bid", "coin": "XMR", "for_utc_day": "2026-12-10", "prior_close": 356.62, "bid": 244.394591, "bid_pct": -31.47, "depth_atr": 2.5, "made_at": "2026-12-10T13:44+00:00"}

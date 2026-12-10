@@ -649,3 +649,12 @@ Owner-shared screenshot; original URL not captured. Source family: social media 
 - paper_v3: 16 scored, 0 new fills. Running 14 fills, mean −1.98%. Core 0/8 votes, vol30 0.753, target 25%.
 - Polymarket (gamma-api.polymarket.com, bitcoin tag): December hit $50k 97% (from 77.5%), $55k 51.5% (from 36.5%), $60k 22.9% (from 14.9%); December dip to $40k 26%; 2026 dip to $35k 11%. Week 7–13 Dec hit $52k 56.5%, $54k 29%. Above $50k on 11 Dec 45.5%, on 14 Dec 47%.
 - Context (news snippets, unverified): Tue 8 Dec S&P 500 +0.48%, Nasdaq +0.84%, Dow +0.63% to 50,738.80 on a tech rebound. Fed decision today; several outlets now describe a quarter-point *hike* as expected, with Trump publicly demanding the "lowest interest rate of any country." Nvidia filing/report due. ETF-flow and liquidation searches returned nothing.
+
+## 10 Dec 2026 (daily check, 13:45 UTC, Thursday)
+
+- BTC (Kraken) last $48,105; 9 Dec close **$50,430.0** (H 51,077.8), the first daily close back above the $50k ladder level since the break. Today it has given it back (L 47,457.6). $55k/$60k, the 21 Nov low ($55,106) and the ~$72.4k recovery line all remain far above. AEGIS arms tomorrow (11 Dec); trigger (b) needs a daily close above $55k after arming. $54k review flag still set.
+- drop_monitor: **new drop event 10 Dec 08:00 UTC** (−5.25% vs 48h high). Closest to 30-day high: BCH, XLM, AAVE. Furthest: ZRO, APE, CVX. Scores due ~13 Dec.
+- calls score: unchanged (Claude 12/12, hit 0.33, Brier 0.198; owner 3/3, hit 0.33, Brier 0.335).
+- paper_v3: 16 scored, 0 new fills. Running 14 fills, mean −1.98%. Core 0/8 votes, vol30 0.80, target 25%.
+- Polymarket (gamma-api.polymarket.com, bitcoin tag): December hit $50k resolved yes; $55k 35.5% (from 51.5%), $60k 14.7% (from 22.9%), dip to $40k 31% (from 26%). Above $50k on 11 Dec 19.5%, on 14 Dec 29%.
+- Context: Fed hiked 25 bp to 4.00–4.25%, unanimous, and signalled two more hikes in 2027 (Fortune, https://fortune.com/2026/12/09/fed-unanimously-hikes-rates-signals-two-more-next-year-defying-trump/). S&P 500 about −0.7% after the decision; 10-year yield just under 5%; Micron +11% (unverified). Spot BTC ETFs: +$213.9M (7 Dec), +$418.1M (8 Dec, largest since 21 Oct; FBTC $298M, IBIT $136M), about $809M over three days (SoSoValue via Bitcoin Magazine / Invezz; unverified). Goldman note says Strategy's mNAV premium is near zero (unverified).
