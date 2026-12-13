@@ -673,3 +673,10 @@ Owner-shared screenshot; original URL not captured. Source family: social media 
 - paper_v3: 0 new fills (running 14). Core 0/8 votes, vol30 0.824, BTC target 25% (floor).
 - Polymarket (gamma API, ~13:45Z): December ↑$50k 74.5%, ↑$55k 27.5%, ↑$60k 8.8%, ↓$45k 66.5%, ↓$40k 26.2%. 2026 ↓$40k 26.1%. Above $48k on 13 Dec 44.5%, 14 Dec 48.5%; above $50k on 14 Dec 12%. Week 7–13 ↑$48k resolved-priced 100%.
 - Weekend: no news searches.
+
+## Daily check 13 Dec 2026 (Sun)
+- BTC (Kraken): last $47,959; 12 Dec close $47,602.1; 13 Dec high so far $48,700. Weekly close tonight (00:00 UTC) — prior weekly close 6 Dec $46,385.8, so a close above that is the first rising week for AEGIS trigger (a). No daily close >$55k (trigger b not met). Below $50k/$55k/$60k ladder and $55,106; recovery line $72.4k far.
+- drop_monitor: new score for 10 Dec 08:00 event (72h): least-fallen −3.06%, most-fallen −1.08%, spread −1.98 — most-fallen outperformed for the third event in a row. calls score unchanged: claude 12, hit 0.33, Brier 0.198; owner 3, hit 0.33, Brier 0.335.
+- paper_v3: 0 new fills (running 14). Core 1/8 votes (up from 0), vol30 0.826, BTC target 25% (floor; acts on Sunday close).
+- Polymarket (gamma API, ~13:45Z): December ↑$50k 74.5%, ↑$55k 28.5%, ↑$60k 8.6%, ↓$45k 65.5%, ↓$40k 26.4%. Above $48k on 14 Dec 49%, $50k 11.5%; 15 Dec $50k 19%.
+- Weekend: no news searches.
