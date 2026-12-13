@@ -1,6 +1,6 @@
 # Owner positions
 
-Updated 2026-12-12 23:59 UTC from daily closes. Entry price and date only; sizes are not stored.
+Updated 2026-12-13 13:14 UTC from daily closes. Entry price and date only; sizes are not stored.
 
 | Symbol | Opened | Entry | Last close | Return | Benchmark | Benchmark return | vs benchmark |
 |---|---|---:|---:|---:|---|---:|---:|
