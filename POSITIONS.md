@@ -1,7 +1,7 @@
 # Owner positions
 
-Updated 2026-12-18 20:29 UTC from daily closes. Entry price and date only; sizes are not stored.
+Updated 2026-12-19 04:58 UTC from daily closes. Entry price and date only; sizes are not stored.
 
 | Symbol | Opened | Entry | Last close | Return | Benchmark | Benchmark return | vs benchmark |
 |---|---|---:|---:|---:|---|---:|---:|
-| CRM | 2026-10-21 | 241.78 | 158.05 (2026-12-18) | -34.63% | QQQ | -6.72% | -27.91% |
+| CRM | 2026-10-21 | 241.78 | 157.66 (2026-12-18) | -34.79% | QQQ | -6.52% | -28.27% |
